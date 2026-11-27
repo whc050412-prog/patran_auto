@@ -79,9 +79,6 @@ python run_patran.py --calibrate                         # 窗口布局变了，
 - **重跑：** 从 00 步开始时，Patran 里不能有打开的数据库（File → Close）；同名旧数据库会被自动改名为 `.bak` 备份。
 - 报错信息看 Patran 命令窗口里的红字。
 
-## 加新的结构
-
-每种结构是 `models\` 下的一个 Python 文件。做法是：先在 Patran 里手动做一遍，拿到 Patran 自动录下的 `xxx.db.jou`，再照着它把命令写成参数化的步骤。具体步骤和已知的坑写在 [CLAUDE.md](CLAUDE.md) 里。这份文件是写给 AI 编程助手看的（Claude Code 会自动读取，用其他工具时把它发给对方即可），人看也一样适用。
 
 ## 文件结构
 
