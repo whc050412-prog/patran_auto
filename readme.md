@@ -52,15 +52,6 @@
 - 步骤名里有 `/`（如"生成1/4实体"）会让截图路径变成子目录而崩溃，已用 `safe_name()` 转全角。
 - 截图是按屏幕区域抓的，"总在最前"的窗口（Claude 桌面端悬浮窗等）会被截进去；
   截图前会自动最小化压在 Patran 上的 topmost 窗口（`winctl.minimize_topmost_over`）。
-- **Claude Code 帮忙跑时不要用 computer-use 工具**：它操作期间屏幕四周会有一圈橙色光晕，会被截进图里，
-  而且光晕从边缘渐变到很里面（菜单栏都被染色），裁剪去不掉。用 Bash 直接跑 `run_patran.py` 就没有。
-  Patran 没开时，用 Bash `cmd //c start "" patran.exe` 启动，新启动的窗口能拿到前台。
-- 后台进程不一定能把 Patran 切到前台（Claude 窗口在前时实测失败过，命令被粘进了 Claude 输入框）。
-  现在 `type_command` 粘贴前会检查 Patran 是否在前台、输入框位置上是否是 Patran，不是就报错停下，不会乱粘。
-- 输入框位置标定值存在 `config.local.json`（每台电脑不同，不进 git；2560x1600 屏、窗口最大化时约为 dx 737, dy_from_bottom 53）。
-
-调试顺序：先 `--generate`；单步出问题用 `--from NN --to NN` 重跑（注意已执行过的步骤不要重复执行，会重复建对象）。
-
 ## 注意
 
 - Patran 不认中文路径：工作目录 `work_root` 必须纯英文、无空格（默认 `C:/PatranWork`），`job` 名也只能用英文。截图输出目录可以是中文。
