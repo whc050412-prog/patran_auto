@@ -1,0 +1,20 @@
+{
+  "patran_home": "C:/MSC.Software/Patran_x64/20180",
+  "patran_exe": "C:/MSC.Software/Patran_x64/20180/bin/patran.exe",
+  "work_root": "C:/PatranWork",
+  "output_root": "输出",
+  "play_command": "sf_play( \"{ses}\" )",
+  "marker_command": "utl_process_spawn( \"cmd /c type nul > {flag}\", FALSE )",
+  "views": {
+    "iso": [
+      "ga_view_aa_set( 25., -35., 0. )",
+      "gu_fit_view(  )"
+    ],
+    "top": [
+      "ga_view_aa_set( 90., 0., 0. )",
+      "gu_fit_view(  )"
+    ]
+  },
+  "settle_seconds": 2.0,
+  "default_timeout": 120
+}

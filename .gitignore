@@ -1,0 +1,16 @@
+# 本机标定的输入框位置（每台电脑不同）
+config.local.json
+
+# 运行结果：截图、数据库副本、运行记录
+输出/
+
+# Patran 产生的文件（以防放进了本文件夹）
+*.db
+*.db.jou
+*.bak
+*.ses
+*.ses.*
+
+# Python
+__pycache__/
+*.pyc
